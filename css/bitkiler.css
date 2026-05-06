@@ -1,0 +1,170 @@
+/* Bitkiler sayfasındaki verileri göstermek için tailwindcss'in default ayarları */
+.bitkiler menu,
+.bitkiler ol,
+.bitkiler ul {
+  list-style: inherit;
+  margin: 0;
+  padding: 0;
+}
+.bitkiler h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+.bitkiler h2 {
+  font-size: 1.5em;
+  margin: 0.83em 0;
+}
+.bitkiler h3 {
+  font-size: 1.17em;
+  margin: 1em 0;
+}
+.bitkiler h4 {
+  font-size: 1em;
+  margin: 1.33em 0;
+}
+.bitkiler h5 {
+  font-size: 0.83em;
+  margin: 1.67em 0;
+}
+.bitkiler h6 {
+  font-size: 0.67em;
+  margin: 2.33em 0;
+}
+.bitkiler p {
+  margin: 1em 0;
+}
+.bitkiler blockquote {
+  margin: 1em 0;
+}
+.bitkiler ol,
+.bitkiler ul {
+  padding-left: 2em;
+}
+.bitkiler a {
+  color: #3182ce;
+  text-decoration: underline;
+}
+.bitkiler a:hover {
+  color: #2c5282;
+}
+.bitkiler a:active {
+  color: #2a4365;
+}
+.bitkiler a:visited {
+  color: #6366f1;
+}
+
+.bitkiler hr {
+  height: 0;
+  margin: 1em 0;
+  overflow: hidden;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.bitkiler hr:before {
+  display: table;
+  content: "";
+}
+.bitkiler hr:after {
+  display: table;
+  clear: both;
+  content: "";
+}
+.bitkiler table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+.bitkiler td,
+.bitkiler th {
+  padding: 0;
+}
+.bitkiler th {
+  text-align: left;
+}
+.bitkiler code,
+.bitkiler kbd,
+.bitkiler pre,
+.bitkiler samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+.bitkiler pre {
+  margin: 1em 0;
+  overflow: auto;
+}
+.bitkiler pre code {
+  display: block;
+  padding: 1em 1.5em;
+  color: #f7fafc;
+  background: #2d3748;
+}
+.bitkiler code {
+  padding: 0.2em 0.4em;
+  color: #f7fafc;
+  background: #2d3748;
+}
+.bitkiler kbd {
+  padding: 0.1em 0.4em;
+  font-size: 0.8em;
+  color: #f7fafc;
+  background: #2d3748;
+  border-radius: 0.2em;
+}
+.bitkiler kbd kbd {
+  padding: 0;
+  font-size: 1em;
+  font-weight: bold;
+}
+.bitkiler samp {
+  display: none;
+  padding: 0.2em 0.4em;
+  font-size: 0.8em;
+  color: #f7fafc;
+  background: #2d3748;
+  border-radius: 0.2em;
+}
+.bitkiler samp samp {
+  padding: 0;
+  font-size: 1em;
+  font-weight: bold;
+}
+.bitkiler abbr {
+  border-bottom: 1px dotted #e2e8f0;
+  cursor: help;
+}
+.bitkiler acronym {
+  border-bottom: 1px dotted #e2e8f0;
+  cursor: help;
+}
+.bitkiler address {
+  margin: 1em 0;
+  font-style: normal;
+}
+.bitkiler b,
+.bitkiler strong {
+  font-weight: bold;
+}
+.bitkiler dfn {
+  font-style: italic;
+}
+.bitkiler mark {
+  background: #f7fafc;
+  color: #2d3748;
+}
+.bitkiler small {
+  font-size: 0.8em;
+}
+.bitkiler sub,
+.bitkiler sup {
+  font-size: 0.8em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+.bitkiler sup {
+  top: -0.5em;
+}
+.bitkiler sub {
+  bottom: -0.25em;
+}
