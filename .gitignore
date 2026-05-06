@@ -1,0 +1,44 @@
+# Sistem ve geçici dosyalar
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*~
+*.tmp
+*.temp
+*.log
+*.cache
+*.bak
+*.swp
+*.pid
+*.seed
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# PHP / proje yapılandırması
+vendor/
+.env
+api/connection.php
+
+# Derlenmiş / üretim / node
+dist/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Yüklenen kullanıcı dosyaları / runtime içerik
+api/uploads/
+uploads/
+tmp/
+temp/
+cache/
